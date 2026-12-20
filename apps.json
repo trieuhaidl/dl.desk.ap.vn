@@ -1,0 +1,11 @@
+[
+  {"id":"linuxdvr","icon":"linuxdvr.png","ten":"LinuxDVR","mo_ta":"Biến máy tính thành đầu ghi camera: xem trực tiếp, ghi 24/7, xem lại và xuất video. Dùng thử 30 ngày.",
+   "phien_ban":"1.3.2","ngay":"11/12/2026","bytes":43233648,
+   "file":"https://github.com/trieuhaidl/linuxdvr-releases/releases/download/v1.3.2/linuxdvr_1.3.2_amd64.deb",
+   "sha256":"249ad491653dece8fd2298e1c62e06b5540a6931fde7ca599bc442f49f969488",
+   "lien_ket":[["Hướng dẫn (PDF)","https://github.com/trieuhaidl/linuxdvr-releases/releases/download/v1.3.2/HuongDan-LinuxDVR.pdf"],["Các bản trước","https://github.com/trieuhaidl/linuxdvr-releases/releases"]]},
+  {"id":"lichvannien","icon":"lichvannien.svg","ten":"Lịch Vạn Niên","mo_ta":"Lịch âm dương trên màn hình desktop, có ngày lễ, ngày tốt xấu, ghi chú và nhắc việc theo cả ngày âm."},
+  {"id":"nenfile","icon":"nenfile.png","ten":"Nén file","mo_ta":"Giảm dung lượng Word, Excel, PowerPoint, PDF, ảnh, video và âm thanh mà không ghi đè file gốc."},
+  {"id":"nengiainen","icon":"nengiainen.svg","ten":"Nén & Giải nén","mo_ta":"Mở và giải nén zip, rar, 7z; tạo zip, 7z. Làm việc trực tiếp trên ổ mạng."},
+  {"id":"chuyenfont","icon":"chuyenfont.png","ten":"Chuyển font","mo_ta":"Đổi văn bản Word, Excel, PowerPoint dùng font VNI, TCVN3 sang Unicode."}
+]
